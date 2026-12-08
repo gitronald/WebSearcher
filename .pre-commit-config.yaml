@@ -2,7 +2,7 @@
 default_stages: [pre-commit]
 repos:
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.3
+    rev: v0.17.6
     hooks:
       - id: ruff-format
       - id: ruff-check
@@ -27,7 +27,7 @@ repos:
     hooks:
       - id: planners-index
         name: 'regenerate plan index after merge'
-        entry: uv run planners index .
+        entry: uv run planners index . --after-merge
         language: system
         stages: [post-merge]
         always_run: true
