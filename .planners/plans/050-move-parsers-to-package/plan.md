@@ -64,7 +64,7 @@ package that re-exports `parse_serp`:
 
 `Component`, `ComponentList`, and the `component_types` helpers are **internal**
 (not in `WebSearcher/__init__.py`'s `__all__`), so moving them is not a public
-break. Downstream dict-style consumers (e.g. SearchAudits) touch parsed-result
+break. Downstream dict-style consumers touch parsed-result
 *dicts* and `parse_serp` / `SearchEngine`, none of which change.
 
 ### Import-rewrite rule (depth changes)
@@ -273,7 +273,7 @@ entirely, so there is no edge to defer.
   `from ..parsers.parsers import parse_serp`, and call `parse_serp(...)` directly
   (was `parsers.parse_serp(...)`).
 
-**Downstream gate cleared:** confirmed the public consumer (the SearchAudits
+**Downstream gate cleared:** confirmed the downstream consumer (its
 crawl/analysis code) only calls top-level `ws.parse_serp(...)` (kept intact) and
 never touches the `WebSearcher.parsers.parse_serp` attribute — its two
 `WebSearcher.parsers` references are logger-name strings, not imports.

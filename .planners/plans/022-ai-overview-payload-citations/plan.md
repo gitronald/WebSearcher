@@ -58,7 +58,7 @@ Build a source list by walking `ul.bTFeG > li.CyMdWb` in document order and, for
 
 **IMPORTANT: preserve the rank order of the sources as they appear in the inline tray.** Do not reorder by `source_id`, by payload arrival order, or by publisher. The tray order is Google's curated ranking and is meaningful to downstream consumers.
 
-`text` field is removed in favor of explicit `publisher` / `title` — downstream consumers (e.g., SearchAudits) need to be updated. Flag in CHANGELOG.
+`text` field is removed in favor of explicit `publisher` / `title` — downstream consumers need to be updated. Flag in CHANGELOG.
 
 **3. `_extract_body` text cleanup + citations**
 
@@ -127,7 +127,7 @@ Unattributed buttons with no payload data → skip entirely. Unattributed button
 - Comment parsing must run on raw HTML, not the bs4 tree.
 - Two registrar tokens (`TgQPHd`, `Sv6Kpe`) — the `Sv6Kpe` variant has no `|` separator before its JSON.
 - 26 SERP snapshots will need regeneration (same set plan 021 touched).
-- Downstream consumers (SearchAudits) will see breaking changes on `sources[*]`. Mention in CHANGELOG under the next version's "Changed" section.
+- Downstream consumers will see breaking changes on `sources[*]`. Mention in CHANGELOG under the next version's "Changed" section.
 
 ## Log
 
