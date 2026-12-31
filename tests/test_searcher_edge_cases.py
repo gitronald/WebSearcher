@@ -68,7 +68,7 @@ def test_per_search_headers_do_not_leak_into_the_session():
 
 def test_recorded_user_agent_matches_lowercase_header_override():
     sesh = requests.Session()
-    sent: list[str] = []
+    sent: list[str | bytes] = []
 
     def _get(url, **kwargs):
         prepared = sesh.prepare_request(requests.Request("GET", url, headers=kwargs["headers"]))
