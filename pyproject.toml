@@ -1,6 +1,6 @@
 [project]
 name = "WebSearcher"
-version = "0.14.3"
+version = "0.14.4"
 description = "Tools for conducting, collecting, and parsing web search"
 authors = [{name = "Ronald E. Robertson", email = "rer@acm.org"}]
 keywords = ["web", "search", "parser"]
@@ -27,7 +27,8 @@ ws-demo = 'WebSearcher.demos:main'
 
 # repotemplates release stamp, set by init.sh and install-template; inert to consumers.
 [tool.repotemplates]
-version = "0.15.0"
+version = "0.22.2"
+keep = {".github/workflows/publish.yml" = "0.22.2", ".github/workflows/test.yml" = "0.22.2"}
 
 [dependency-groups]
 dev = [

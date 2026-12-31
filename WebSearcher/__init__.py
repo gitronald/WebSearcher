@@ -1,4 +1,4 @@
-__version__ = "0.14.3"
+__version__ = "0.14.4"
 
 import logging
 from typing import TYPE_CHECKING

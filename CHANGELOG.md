@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.14.4] - 2026-12-30
+
+### Changed
+
+- No change to the package itself. The packages locked for its development are updated, with security fixes for pyarrow, filelock, and soupsieve.
+
 ## [0.14.3] - 2026-11-13
 
 ### Changed

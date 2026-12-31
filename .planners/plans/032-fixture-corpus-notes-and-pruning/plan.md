@@ -245,7 +245,7 @@ the thin-shape representative `7049404a2dd6`), one of each near-duplicate pair
 These records are committed to a **public** repo. While rewriting the files:
 
 - Drop the private-repo name from any note text (the curated v0.7.2 notes currently
-  say "Captured via SearchAudits ...") — use a neutral provenance clause.
+  say "Captured via ..." and name it) — use a neutral provenance clause.
 - **Decided: keep** the `GOOGLE_ABUSE_EXEMPTION` token (with its embedded client IP)
   on record `7049404a2dd6` as a deliberate artifact — it documents how the crawler
   obtained an abuse exemption, which is worth preserving. Not scrubbed.
