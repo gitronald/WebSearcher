@@ -1334,7 +1334,7 @@ wheels = [
 
 [[package]]
 name = "websearcher"
-version = "0.14.4"
+version = "0.14.5a0"
 source = { editable = "." }
 dependencies = [
     { name = "brotli" },
